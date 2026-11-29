@@ -47,7 +47,7 @@ Options: `python siamese_nn.py --epochs 20`. Training takes a few minutes on CPU
 - Pairs: all same-person combinations are positives (label 1); the same number of random different-person pairs are negatives (label 0).
 - Decision rule: distance < threshold means same person. Threshold is chosen on validation pairs, saved in `models/threshold.json`.
 - Webcam vs dataset: AT&T images have dark backgrounds and fixed lighting, so webcam distances can be larger. If genuine users are rejected, raise the threshold slider in the GUI (or press `+` in the OpenCV window); if strangers are accepted, lower it. Register in the same lighting you will test in.
-- Report screenshots: training plots and summaries are in `outputs/`; take webcam/GUI screenshots yourself (the assignment requires your own).
+- Report screenshots: training plots and summaries are in `outputs/`; take webcam/GUI screenshots yourself (the assignment requires your own). 
 
 ## 5. Troubleshooting
 - `No module named tensorflow`: wrong interpreter or Python 3.12+. Recreate the venv with 3.10/3.11.
