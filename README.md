@@ -92,4 +92,4 @@ Follow the dedicated [Face Recognition README](./06-Siamese-Neural-Network-Face-
 
 - The five notebook assignments are provided as Jupyter notebooks. The sixth assignment is a Python face-recognition application rather than a notebook.
 - The notebooks and their cells were retained from the supplied assignment files; this repository README describes their contents but does not claim independent validation of every result.
-- Check each project README for its own setup and execution details.
+- Check each project README for its own setup and execution details. 
