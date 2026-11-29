@@ -41,4 +41,4 @@ The face-recognition project uses a Siamese Neural Network and includes Python m
 - The notebooks are retained as uploaded; the assignment code and cells have not been rewritten.
 - Notebook outputs are retained where they were part of the uploaded notebooks.
 - Large datasets and user-specific runtime data should not be committed to this repository.
-- Review dataset licences and model/data usage terms before redistributing datasets or generated artifacts.
+- Review dataset licences and model/data usage terms before redistributing datasets or generated artifacts. 
