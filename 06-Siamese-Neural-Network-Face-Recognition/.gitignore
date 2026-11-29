@@ -1,0 +1,24 @@
+# Virtual Environment (Very important to exclude)
+venv/
+
+# Python Cache files
+__pycache__/
+*.pyc
+
+# Registered Users (Dynamic user embeddings)
+registered_users/*.npy
+
+# Datasets (Often too large for GitHub; users should download it themselves)
+dataset/att_faces/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+#trained model
+models/siamese_nn.h5
+# Local registration data may contain biometric embeddings and face images
+registered_users/users.db
+registered_users/**/*.npy
+registered_users/*/
+outputs/cropped_face.png

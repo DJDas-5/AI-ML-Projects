@@ -1,0 +1,7 @@
+{
+  "threshold": 1.1400000000000001,
+  "validation_accuracy": 0.8311111111111111,
+  "test_accuracy": 0.9422222222222222,
+  "margin": 1.0,
+  "epochs": 10
+}
