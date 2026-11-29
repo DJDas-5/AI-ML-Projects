@@ -14,4 +14,4 @@ Open `diabetes-prediction-mlp.ipynb` in Jupyter Notebook, JupyterLab, or Google 
 
 - Dataset files are not bundled unless explicitly included in the notebook folder.
 - Install the Python libraries required by the notebook before running it.
-- Some deep-learning workloads may run faster with a supported GPU runtime.
+- Some deep-learning workloads may run faster with a supported GPU runtime..
